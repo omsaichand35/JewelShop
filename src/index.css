@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Muted Luxury Gold/Bronze Accent (#b89b72) */
+  --color-amber-500: #b89b72;
+  --color-amber-400: #c9b393;
+  --color-amber-300: #dac9b3;
+  --color-amber-200: #ebdfd3;
+  --color-amber-600: #a28359;
+  --color-amber-700: #8c6e4a;
+  --color-amber-800: #6b5133;
+  --color-amber-900: #4b3721;
+  --color-amber-950: #1a1208;
+}
+
+/* Custom Grid Overlay from Sophisticated Light design */
+.sophisticated-grid-bg {
+  position: relative;
+}
+.sophisticated-grid-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  pointer-events: none;
+  background-image: radial-gradient(#b89b72 1.2px, transparent 0);
+  background-size: 50px 50px;
+  z-index: 1;
+}
+
+/* Custom fade scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FCFBF9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 155, 114, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 155, 114, 0.55);
+}

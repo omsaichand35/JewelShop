@@ -1,0 +1,243 @@
+{
+  "products": [
+    {
+      "id": "custom-1782724089268",
+      "name": "Lakshmi Devi Pendent",
+      "category": "Rings",
+      "price": 4221,
+      "image": "blob:https://ais-dev-sdodthkhd6fhqhffil5snw-929145395648.asia-east1.run.app/0f0ff3b0-a4c5-4a50-8ca2-f220819672fe",
+      "images": [
+        "blob:https://ais-dev-sdodthkhd6fhqhffil5snw-929145395648.asia-east1.run.app/0f0ff3b0-a4c5-4a50-8ca2-f220819672fe"
+      ],
+      "metal": "18k Yellow Gold",
+      "gemstone": "Diamond",
+      "carats": 1,
+      "description": "Lakshmi Devi Pendent.",
+      "specs": {
+        "metal": "18k Yellow Gold",
+        "stone": "1ct Diamond",
+        "clarity": "VVS1",
+        "color": "D (Colorless)",
+        "sku": "LJ-CT-7348"
+      },
+      "useDynamicPricing": true,
+      "metalType": "gold",
+      "metalGrams": 6,
+      "gemType": "diamond",
+      "gemCarats": 1,
+      "makingCharges": 250
+    },
+    {
+      "id": "item-1",
+      "name": "The Royal Nizam Diamond Necklace",
+      "category": "Necklaces",
+      "price": 34500,
+      "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600",
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=600",
+        "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=600"
+      ],
+      "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-girl-smiling-with-beautiful-makeup-and-earrings-44247-large.mp4",
+      "metal": "18k White Gold",
+      "gemstone": "Diamond",
+      "carats": 4.5,
+      "description": "An absolute masterwork of heritage Nizam faceting. Delicate loops of 18k white gold studded with VS1-grade round diamonds draping into a pear-cut centerpiece. Fits elegantly for royal receptions.",
+      "specs": {
+        "metal": "18k White Gold",
+        "stone": "Round & Pear Cut Diamonds",
+        "clarity": "VS1",
+        "color": "F (Colorless)",
+        "sku": "LJ-NC-0041"
+      },
+      "purity": "18k Gold (75.0% Pure)",
+      "weightGrams": 42.5,
+      "stoneDetails": "4.5ct Brilliant Cut Diamonds",
+      "makingCharges": 350,
+      "occasion": "Wedding",
+      "size": "16 Inches (Standard)",
+      "availability": true,
+      "useDynamicPricing": true,
+      "metalType": "gold",
+      "metalGrams": 42.5,
+      "gemType": "diamond",
+      "gemCarats": 4.5
+    },
+    {
+      "id": "item-2",
+      "name": "Classic Temple Kada Bangles",
+      "category": "Bangles",
+      "price": 8400,
+      "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600",
+        "https://images.unsplash.com/photo-1512163143273-bde0e3cc7407?q=80&w=600"
+      ],
+      "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-jeweler-polishing-a-ring-with-a-rotary-tool-44161-large.mp4",
+      "metal": "22k Yellow Gold",
+      "gemstone": "Ruby",
+      "carats": 1.2,
+      "description": "Handcrafted 22-carat yellow gold Bangles featuring intricate embossed deity patterns and premium Burma ruby accents. Built with a robust traditional screw hinge clasp.",
+      "specs": {
+        "metal": "22k Yellow Gold",
+        "stone": "Burma Rubies",
+        "clarity": "VVS2",
+        "color": "Pigeon Blood Red",
+        "sku": "LJ-BG-8091"
+      },
+      "purity": "22k Gold (91.6% Pure)",
+      "weightGrams": 32,
+      "stoneDetails": "1.2ct Burma Rubies & Flat Polki Diamonds",
+      "makingCharges": 400,
+      "occasion": "Temple Jewellery",
+      "size": "2.6 (Medium)",
+      "availability": true,
+      "useDynamicPricing": true,
+      "metalType": "gold",
+      "metalGrams": 32,
+      "gemType": "ruby",
+      "gemCarats": 1.2
+    },
+    {
+      "id": "item-3",
+      "name": "The Celeste Veridian Drop Earrings",
+      "category": "Earrings",
+      "price": 13200,
+      "image": "https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=600",
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=600"
+      ],
+      "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-diamond-ring-sparkling-under-light-42171-large.mp4",
+      "metal": "18k Yellow Gold",
+      "gemstone": "Emerald",
+      "carats": 2.8,
+      "description": "Mesmerizing natural Colombian emeralds drop elegantly from miniature gold leaf settings. Meticulously framed with top-tier conflict-free micro-pave diamonds.",
+      "specs": {
+        "metal": "18k Yellow Gold",
+        "stone": "Pear Colombian Emeralds",
+        "clarity": "VVS1",
+        "color": "Vivid Forest Green",
+        "sku": "LJ-ER-3012"
+      },
+      "purity": "18k Gold (75.0% Pure)",
+      "weightGrams": 14.2,
+      "stoneDetails": "2.8ct Colombian Emeralds & 1.1ct Round Diamonds",
+      "makingCharges": 350,
+      "occasion": "Gala Dinner",
+      "size": "2.2 Inches Drop",
+      "availability": true,
+      "useDynamicPricing": true,
+      "metalType": "gold",
+      "metalGrams": 14.2,
+      "gemType": "emerald",
+      "gemCarats": 2.8
+    }
+  ],
+  "commodityRates": {
+    "gold": 78.5,
+    "silver": 1.25,
+    "platinum": 42.8,
+    "diamond": 3500,
+    "emerald": 1800,
+    "sapphire": 1500,
+    "ruby": 2200
+  },
+  "orders": [
+    {
+      "id": "ORD-128318",
+      "userId": "user-guest",
+      "customerName": "Duchess Beatrice",
+      "customerEmail": "beatrice.n@royal.uk",
+      "customerMobile": "+44 7700 900077",
+      "items": [
+        {
+          "id": "item-1",
+          "name": "The Royal Nizam Diamond Necklace",
+          "price": 34500,
+          "image": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600",
+          "quantity": 1,
+          "engraving": "B ✧ R"
+        }
+      ],
+      "total": 34500,
+      "address": "Belgravia, London SW1X, United Kingdom",
+      "paymentMethod": "wire",
+      "status": "Delivered",
+      "date": "June 28, 2026"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb-1",
+      "customerName": "Lady Alexandra",
+      "customerEmail": "alexandra.k@mayfair.com",
+      "rating": 5,
+      "review": "The bespoke ring atelier is a dream come true! I was able to customize my emerald halo piece and the virtual consultant Aurelia guided me through the clarity tiers with extreme poise. Absolutely exceptional.",
+      "suggestions": "None, the service is truly magnificent.",
+      "status": "Approved",
+      "reply": "We are honored by your kind words, Lady Alexandra. Knowing that our custom atelier helped you build your dream emerald halo is the highest reward for our artisans.",
+      "date": "June 25, 2026"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-1",
+      "name": "Duchess Beatrice",
+      "mobile": "+44 7700 900077",
+      "email": "beatrice.n@royal.uk",
+      "address": "Belgravia, London SW1X, United Kingdom",
+      "createdAt": "2026-06-25T12:00:00.000Z"
+    }
+  ],
+  "gallery": [
+    {
+      "url": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=600",
+      "title": "The Maharaja Royal Set",
+      "album": "Wedding Jewellery",
+      "desc": "A stunning 22-carat gold collar studded with hand-selected polki and mint Zambian emerald drops."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1599643477877-530eb83abc8e?q=80&w=600",
+      "title": "Duchess Nizam Drops",
+      "album": "Wedding Jewellery",
+      "desc": "Dazzling white pear brilliant diamonds dripping gracefully on a premium white gold structure."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=600",
+      "title": "Minima Teardrop Pendant",
+      "album": "Daily Wear",
+      "desc": "A single 18k rose gold fine link necklace with a pristine conflict-free pear solitaire diamond."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1635767798638-3e25273a8236?q=80&w=600",
+      "title": "Forest Leaf studs",
+      "album": "Daily Wear",
+      "desc": "Simple and delicate natural emerald drop earrings configured in custom gold leaf structures."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=600",
+      "title": "The Heritage Divine Kada",
+      "album": "Temple Jewellery",
+      "desc": "Heavy 22-carat yellow gold bangle featuring deeply embossed temple deity carvings."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1512163143273-bde0e3cc7407?q=80&w=600",
+      "title": "Royal Devasa Ruby Cuff",
+      "album": "Temple Jewellery",
+      "desc": "Warm rose gold structural cuffs holding natural Burma rubies inside antique floral borders."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=600",
+      "title": "The Aurum Crown Solitaire",
+      "album": "Diamond Collection",
+      "desc": "Our master GIA solitaire diamond in its iconic 6-prong 18k yellow gold setting."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?q=80&w=600",
+      "title": "The Infinite Scintilla Band",
+      "album": "Diamond Collection",
+      "desc": "A breathtaking full-circle platinum channel ring studded with D-colorless ideal cut diamonds."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "LuxeJwel",
+  "description": "An elegant, premium jewelry showroom with a bright, luxurious aesthetic. Browse fine diamond and colored gemstone rings, find your perfect size, and try on masterpieces virtually using your live camera feed.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
